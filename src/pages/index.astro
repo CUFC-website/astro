@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FeatureCard from '../components/FeatureCard.astro';
+---
+<BaseLayout title="Astro Apache Starter" description="A static Astro starter website ready for Apache hosting.">
+  <header class="container nav">
+    <div class="brand">Astro Apache Starter</div>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#deploy">Deploy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <p class="eyebrow">Static Astro site</p>
+        <h1>Fast website, simple Apache deployment.</h1>
+        <p class="lead">
+          Edit this starter, run one build command, then copy the generated <code>dist</code> files into your Apache document root.
+        </p>
+        <div class="button-row">
+          <a class="button primary" href="#deploy">View deployment steps</a>
+          <a class="button" href="https://docs.astro.build/" rel="noreferrer">Astro docs</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="container grid" aria-label="Features">
+      <FeatureCard title="Static output" body="No Node.js server is needed in production. Apache serves the generated HTML, CSS and JavaScript files." />
+      <FeatureCard title="Component structure" body="Layouts, pages and components are separated so the site is easy to extend." />
+      <FeatureCard title="Apache friendly" body="The build output is ready to copy to /var/www/html or any configured VirtualHost directory." />
+    </section>
+
+    <section id="deploy" class="container grid" aria-label="Deployment summary">
+      <article class="card">
+        <h2>Deployment summary</h2>
+        <p>Build with <code>npm run build</code>. Upload the contents of <code>dist/</code>, not the project source folder.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Built with Astro. Hosted on Apache.</div>
+  </footer>
+</BaseLayout>
